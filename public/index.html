@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A runnable ECO-SYS project starter for ECO-SYS Security Event Analytics.">
+    <title>ECO-SYS Security Event Analytics | ECO-SYS</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar"><span class="brand">ECO-SYS / STARTER</span><span class="status"><i></i> Local demo</span></header>
+      <section class="hero">
+        <p class="eyebrow">defensive security</p>
+        <h1>ECO-SYS Security Event Analytics</h1>
+        <p class="summary">A defensive configuration and policy review starter. It inspects local sample data only and does not probe external systems.</p>
+        <button id="run-demo" type="button">Run local demo</button>
+      </section>
+      <section class="panel" aria-labelledby="result-title">
+        <div class="panel-head"><h2 id="result-title">Demo output</h2><span id="health">Checking service...</span></div>
+        <pre id="result" aria-live="polite">Choose “Run local demo” to inspect deterministic sample output.</pre>
+      </section>
+      <footer>Node.js 22 · No external services or credentials required</footer>
+    </main>
+  </body>
+</html>
