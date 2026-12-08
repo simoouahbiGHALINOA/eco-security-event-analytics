@@ -1,24 +1,42 @@
 # ECO-SYS Security Event Analytics
 
-A defensive configuration and policy review starter. It inspects local sample data only and does not probe external systems.
+> A local starter for Security Event Analytics in defensive cybersecurity.
 
-This repository is a runnable Node.js 22 starter with a local browser UI, health endpoint, deterministic demo, tests, and CI. It uses no external services or credentials.
+## What this repository is for
 
-## Requirements
+This repository is the ECO-SYS starting point for **Security Event Analytics**. Its focus is reviewing local security configuration against a small defensive baseline. Use it to explore the problem area, add domain rules, and validate changes locally.
 
-- Node.js 22 or newer
-- npm 10 or newer
+## What it can do today
 
-## Install and run
+The demo audits sample settings for debug mode, public admin access, unconfirmed at-rest encryption, and default credentials. It does not scan networks, repositories, or third-party systems.
+
+## What you will find
+
+- `src/core.js` — tested domain helpers for the defensive security demo.
+- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
+- `public/` — the local interface and its styles.
+- `test/core.test.js` — unit and HTTP tests.
+- `docs/` — architecture and development notes.
+- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+
+## What solution you get
+
+A safe offline baseline check that reports concrete configuration findings and can be extended with documented policy rules.
+
+The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+
+## Run it
+
+Requirements: Node.js 22+ and npm 10+.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173) and select **Run local demo**.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
-## Quality checks
+Run the checks before changing or sharing the starter:
 
 ```sh
 npm run lint
@@ -26,10 +44,10 @@ npm run build
 npm test
 ```
 
-The HTTP health check is available at `/api/health`; the deterministic sample is available at `/api/demo`.
+## Next steps
 
-## Scope and safety
+Define a versioned policy schema, add representative configuration fixtures, and preserve explicit, actionable findings.
 
-This is a starter, not a production implementation. The demo is local and deterministic. Security examples inspect sample configuration only. Compute examples simulate scheduling. System and firmware examples validate manifests read-only and do not write to hardware.
+## Scope
 
-See [architecture notes](docs/ARCHITECTURE.md) and [development guide](docs/DEVELOPMENT.md).
+This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
