@@ -1,53 +1,58 @@
-# ECO-SYS Security Event Analytics
+<div align="center">
 
-> A local starter for Security Event Analytics in defensive cybersecurity.
+# eco-security-event-analytics
 
-## What this repository is for
+**ECO-SYS | Security Event Analytics Project**
 
-This repository is the ECO-SYS starting point for **Security Event Analytics**. Its focus is reviewing local security configuration against a small defensive baseline. Use it to explore the problem area, add domain rules, and validate changes locally.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics/blob/main/LICENSE)
+[![Technology: Node.js](https://img.shields.io/badge/Technology-Node.js-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics)
 
-## What it can do today
+</div>
 
-The demo audits sample settings for debug mode, public admin access, unconfirmed at-rest encryption, and default credentials. It does not scan networks, repositories, or third-party systems.
+---
 
-## What you will find
+## Overview
 
-- `src/core.js` — tested domain helpers for the defensive security demo.
-- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
-- `public/` — the local interface and its styles.
-- `test/core.test.js` — unit and HTTP tests.
-- `docs/` — architecture and development notes.
-- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+**eco-security-event-analytics** is the ECO-SYS project for security-event analytics. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-## What solution you get
+## Project layout
 
-A safe offline baseline check that reports concrete configuration findings and can be extended with documented policy rules.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+## Development
 
-## Run it
+The primary implementation technology is **Node.js**.
 
-Requirements: Node.js 22+ and npm 10+.
-
-```sh
+```powershell
 npm ci
 npm run dev
-```
-
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-Run the checks before changing or sharing the starter:
-
-```sh
-npm run lint
 npm run build
 npm test
 ```
 
-## Next steps
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-Define a versioned policy schema, add representative configuration fixtures, and preserve explicit, actionable findings.
+## ECO-SYS integration
 
-## Scope
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics) | [README](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics/blob/main/LICENSE)
+
+</div>
