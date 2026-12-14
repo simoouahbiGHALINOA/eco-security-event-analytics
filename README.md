@@ -78,3 +78,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics) | [README](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-security-event-analytics/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🛡️ Security Event Analytics
+
+**About 🎯:** Security Event Analytics is an ECO-SYS project concept 📊 for Defensive cybersecurity, documented in a dedicated repository.
+
+📈 **Website:** [https://simoouahbighalinoa.github.io/eco-security-event-analytics/](https://simoouahbighalinoa.github.io/eco-security-event-analytics/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫘
+
+🦓 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
