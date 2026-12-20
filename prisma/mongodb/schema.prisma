@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/client"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model SecurityEvent {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  eventKey           String   @unique
+  sourceService      String
+  eventType          String
+  severity           String
+  status             String   @default("OPEN")
+  details            Json?
+  occurredAt         DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, severity, occurredAt])
+  @@map("eco_security_event_analytics_events")
+}
