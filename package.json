@@ -1,5 +1,5 @@
 {
-  "name": "eco-security-event-analytics",
+  "name": "@eco/security-event-analytics",
   "version": "1.0.0",
   "private": true,
   "type": "module",
